@@ -1,27 +1,27 @@
-## Install Prerequisites (Ubuntu 10.10)
+# Install the Prerequisites
 
 Pop open a terminal and run the following commands to get started.
 
-#### Libraries & Build Tools
+### Libraries & Build Tools
 
 These are used by gems like nokogiri or by our install scripts:
 
     sudo apt-get install bison openssl libreadline5 libreadline5-dev curl zlib1g zlib1g-dev libssl-dev libxml2-dev libxslt-dev libxml2-dev
 
-#### Git
+### Git
 
     sudo apt-get install git-core
 
-#### PostgreSQL and PostGIS
+### PostgreSQL and PostGIS
 
     sudo apt-get install libpq-dev libkdb5-4 postgresql-8.4 postgresql-doc-8.4
     sudo apt-get install postgis postgresql-8.4-postgis
 
-#### Sphinx
+### Sphinx
 
     sudo apt-get install sphinxsearch
 
-#### ImageMagick
+### ImageMagick
 
     sudo apt-get install imagemagick
 
@@ -41,7 +41,7 @@ The bundle executable may not be in your path. If not, run:
 
     sudo ln -s /var/lib/gems/1.8/bin/bundle /usr/local/bin/bundle
     
-#### MongoDB (optional, for page view tracking)
+### MongoDB (optional, for page view tracking)
 
 For Ubuntu 10.10, add this line to `/etc/apt/sources.list`:
 
@@ -55,7 +55,7 @@ Then run:
 
 That should do it, but [other Ubuntus are covered on MongoDB's site](http://www.mongodb.org/display/DOCS/Ubuntu+and+Debian+packages).
 
-#### GeoServer (optional, for vote maps)
+### GeoServer (optional, for vote maps)
 
 These are the prerequisites for GeoServer:
 
@@ -80,8 +80,8 @@ And restart tomcat:
 GeoServer should now be available at [http://localhost:8080/geoserver/web/](http://localhost:8080/geoserver/web/)
 Below, there are full instructions on setting up GeoServer to work with OpenGovernment.
 
-#### DocSplit dependencies (optional, for DocumentCloud Viewer support)
+### DocSplit dependencies (optional, for DocumentCloud Viewer support)
 
 Follow the instructions on [DocSplit's site](http://documentcloud.github.com/docsplit/#installation) for full dependency install instructions. Among the optional items, you will only need tesseract.
 
-Continue with [[General Installation]]
+Next, continue with the [[General Installation]].
