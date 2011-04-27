@@ -2,8 +2,7 @@
 
 ### Basics / Build Tools
 
-Start by installing [Xcode](http://developer.apple.com/technologies/tools/xcode.html)
-Then [install Homebrew](https://github.com/mxcl/homebrew/wiki/installation).
+Start by installing [Xcode](http://developer.apple.com/technologies/tools/xcode.html), then [install Homebrew](https://github.com/mxcl/homebrew/wiki/installation).
 
 If you're using rvm:
 
@@ -12,6 +11,7 @@ If you're using rvm:
     rvm use ree@og
 
 Then run:
+
     brew update
     brew install postgresql
 
