@@ -1,4 +1,4 @@
-## [[Install on Ubuntu]] or [[on Mac OS X]]
+## [[Install on Ubuntu]] or [[on Mac OS X|Install on Mac OS X]]
 
 OpenGovernment is a Ruby on Rails application for aggregating and presenting open government data.
 
