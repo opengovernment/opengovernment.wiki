@@ -50,4 +50,4 @@ Below, there are full instructions on setting up GeoServer to work with OpenGove
 
 Follow the instructions on [Docsplit's site](http://documentcloud.github.com/docsplit/#installation) for full dependency install instructions. Among the optional items, you will only need tesseract.
 
-Next, continue with the [[General Installation]].
+### Now continue with the [[General Installation]].
