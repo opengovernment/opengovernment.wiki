@@ -1,4 +1,3 @@
-
 ## Install Prerequisites (Ubuntu 10.10)
 
 Pop open a terminal and run the following commands to get started.
@@ -84,3 +83,5 @@ Below, there are full instructions on setting up GeoServer to work with OpenGove
 #### DocSplit dependencies (optional, for DocumentCloud Viewer support)
 
 Follow the instructions on [DocSplit's site](http://documentcloud.github.com/docsplit/#installation) for full dependency install instructions. Among the optional items, you will only need tesseract.
+
+Continue with [[General Installation]]
