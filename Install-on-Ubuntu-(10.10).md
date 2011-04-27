@@ -22,9 +22,7 @@ The script has these options:
 
 Once the script is done, you will need to make the config/database.yml and config/api_keys.yml files. There are sample files in config/ to get you going.
 
-Then you should be ready to install data and get going.
-
-Thanks to Jeff Roush for putting together the Ubuntu install scripts.
+Then you should be ready to install data with `rake install` and get going. See [[General Installation]] if you need help with the final steps.
 
 # Manual Install
 
