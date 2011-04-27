@@ -54,3 +54,17 @@ Add a new Store for OpenGovernment. Here are the details:
     Database User & PW should match your database.yml
 
 You'll want to add two new Layers to the `og` Store as well. You'll only need to set the name and title on these--all other settings can remain default. The layers should be called `v_district_people` and `v_district_votes`.
+
+
+## Tests
+To prepare the test database: `RAILS_ENV=test rake db:test:prepare`.
+Then, to run all tests: `rake`.
+
+You can use autotest or spork. To fire up the spork-based drb server, run `script/spec_server`
+
+## Troubleshooting
+
+Many bill versions and documents in state legislatures have FTP URLs associated with them. Ruby 1.8.7's Net::FTP does not negotiate passive FTP and will hang if you are using iptables without the `ip_conntrack_ftp` module.
+
+In `/etc/sysconfig/iptables-config`, add it to `IPTABLES_MODULES`:
+    IPTABLES_MODULES="ip_conntrack_netbios_ns ip_conntrack_ftp"
