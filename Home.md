@@ -1,4 +1,4 @@
-[Install on Ubuntu]
+[[Install on Ubuntu]]
 
 
 ## Install Prerequisites (Ubuntu 10.10)
