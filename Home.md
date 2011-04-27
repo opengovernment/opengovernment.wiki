@@ -18,7 +18,7 @@ We hope you'll get involved! Read our [Contributors' Guide](https://github.com/o
 OpenGovernment relies on the following packages. Full instructions for prerequisites on Ubuntu and Mac OS X are below.
 
   * [Git](http://git-scm.com/)
-  * Ruby Enterprise Edition 1.8.7 recommended (install via [RVM](http://rvm.beginrescueend.com/))
+  * REE 1.8.7 recommended; 1.9.2 works (install via [RVM](http://rvm.beginrescueend.com/))
   * [Bundler](http://gembundler.com/) for rubygem installation
   * PostgreSQL 8.4
   * [PostGIS](http://postgis.refractions.net/) (which requires the [proj4](http://trac.osgeo.org/proj/) and [geos](http://trac.osgeo.org/geos/) libraries)
