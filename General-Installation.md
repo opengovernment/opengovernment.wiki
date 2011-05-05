@@ -10,7 +10,7 @@ Get a copy of the code:
     git submodule update
     bundle install
 
-Set up your `config/database.yml` and `config/api_keys.yml` (see `api_keys.yml.example`).
+Set up your `config/database.yml` and `config/api_keys.yml` (see `api_keys.yml.example`). For a basic dev/test installation, you should only need the Vote Smart API key.
 Now create your database role and give it superuser privileges:
 
     psql postgres
