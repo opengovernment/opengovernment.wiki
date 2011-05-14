@@ -1,6 +1,8 @@
 # Easy Install
 
-1. Start with a copy of Ubuntu 10.10. The OpenGovernment install scripts were tested on clean installs of [Ubuntu server](http://www.ubuntu.com/server/get-ubuntu/download) in a virtual machine using [VirtualBox](http://www.virtualbox.org/). VirtualBox is free, works great, and runs under Windows, OS X, and Linux. [VMWare](http://www.vmware.com/) would work fine, too, if you prefer that.
+We've provided a set of [shell scripts](https://github.com/opengovernment/opengovernment-install) that install the OpenGovernment site on a copy of Ubuntu.
+
+1. Start with a copy of Ubuntu 11.04. The OpenGovernment install scripts were tested on clean installs of [Ubuntu server](http://www.ubuntu.com/server/get-ubuntu/download) in a virtual machine using [VirtualBox](http://www.virtualbox.org/). VirtualBox is free, works great, and runs under Windows, OS X, and Linux. [VMWare](http://www.vmware.com/) would work fine, too, if you prefer that.
 
 2. The scripts do have one prerequisite: git. And if you want to download a read-write copy of your own fork of opengovernment, you will need to [exchange ssh keys](http://help.github.com/linux-key-setup/) between github and your new Ubuntu machine before you run the script.
 
