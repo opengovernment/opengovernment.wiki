@@ -14,3 +14,4 @@ OpenGovernment relies on the following packages. Full instructions for prerequis
   * [Sphinx](http://www.sphinxsearch.com/) is required. [Here are the install instructions](http://freelancing-god.github.com/ts/en/installing_sphinx.html). You can locate your `pg_sql` include directory using `pg_config --pkgincludedir`
   * [GeoServer](http://geoserver.org/display/GEOS/Welcome), if you want to see vote maps
   * [MongoDB](http://mongodb.org/) for page view count support
+  * [pdftk](http://www.pdflabs.com/docs/install-pdftk/) and [tesseract](http://code.google.com/p/tesseract-ocr/) optional requirement for Docsplit dependency, process bills for document-viewer plugin.
