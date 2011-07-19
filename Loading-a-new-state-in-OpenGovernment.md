@@ -1,4 +1,5 @@
 Here's how to load a new state in a production OpenGovernment environment.
+Th LOAD_STATES variable can contain one or more comma-separated state abbreviations.
 
 ### Grab the openstates data and Congressional District boundaries
     LOAD_STATES=NJ RAILS_ENV=production rake fetch:all
