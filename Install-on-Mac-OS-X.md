@@ -15,6 +15,8 @@ Then run:
     brew update
     brew install postgresql
 
+**Note: OS X 10.7 Lion users:** make sure the path for PostgreSQL is [set up properly](/opengovernment/opengovernment/wiki/PostgreSQL-path-on-Mac-OS-X-10.7-Lion) before continuing. 
+
 Now initialize the database, specifying the default encoding, like this:
 
     initdb /usr/local/var/postgres -E utf8
